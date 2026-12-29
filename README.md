@@ -130,12 +130,14 @@ https://github.com/user-attachments/assets/1b635dd1-c169-47e9-b2f0-869359585c92
 
 </details>
 
-## Exclude bake groups
+## Exclude details from a bake
 
-Click `Exclude` next to a Setup and check the bake groups to leave out, so they do not darken nearby parts in the AO.
+Click `Exclude` next to a Setup, then click low-poly details right in the viewport. Hatched details are left out of the bake, so they do not darken nearby parts in the AO. Click a detail again to bring it back, switch the Texture Set to pick details there too, and press `Done`.
 
+- You pick single details, not whole bake groups. The plugin finds the high poly of each detail by position inside its group.
 - The list is separate for every Setup and is saved with the scene.
-- An excluded group gets no valid maps of its own in that Setup. Take its maps from another Setup.
+- An excluded detail gets no valid maps of its own in that Setup. Take its maps from another Setup.
+- If a high-poly mesh covers several details, it is removed only when all of them are excluded. The plugin lists such details.
 - High-poly files must be binary FBX. The original files are never changed.
 
 # <img width="24" height="24" alt="Image" src="https://github.com/user-attachments/assets/33be734e-52f9-4f33-944a-1e3c509d2bd5" /> Marmoset Bridge

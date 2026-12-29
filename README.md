@@ -130,6 +130,14 @@ https://github.com/user-attachments/assets/1b635dd1-c169-47e9-b2f0-869359585c92
 
 </details>
 
+## Exclude bake groups
+
+Click `Exclude` next to a Setup and check the bake groups to leave out, so they do not darken nearby parts in the AO.
+
+- The list is separate for every Setup and is saved with the scene.
+- An excluded group gets no valid maps of its own in that Setup. Take its maps from another Setup.
+- High-poly files must be binary FBX. The original files are never changed.
+
 # <img width="24" height="24" alt="Image" src="https://github.com/user-attachments/assets/33be734e-52f9-4f33-944a-1e3c509d2bd5" /> Marmoset Bridge
 
 Сreates a Marmoset bake scene using meshes and Texture Set settings from Painter and send the renamed maps back.
